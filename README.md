@@ -1,5 +1,7 @@
 ### EX9 Preprocessing on Twitter Data using Rapidminer
-### DATE: 
+### DATE: 12-12-2026
+### NAME: KOMALAVARSHINI.S
+### REG No.: 212224230133
 ### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -26,5 +28,13 @@ for this purpose.
 
 
 ### Output:
+<img width="1466" height="825" alt="image" src="https://github.com/user-attachments/assets/16e1a055-6ef0-4656-9e29-653df56a73ed" />
+
+
+<img width="1465" height="817" alt="image" src="https://github.com/user-attachments/assets/49f5e157-a7af-42af-a2a0-8b3ca09ef71d" />
+
+
+<img width="1453" height="822" alt="image" src="https://github.com/user-attachments/assets/134d5efb-0d31-49b8-90b7-c1673abaf6f3" />
 
 ### Result:
+Thus, the preprocessing technique on Twitter Data using Rapidminer was implemented successfully.
